@@ -1,8 +1,4 @@
 <div align="center">
-  <img height="150" alt="Naruto" src="https://i.pinimg.com/originals/61/71/4f/61714fc4db0374ed61e8fcaedd4bc962.gif" />
-</div>
-
-<div align="center">
   <a href="https://sakawijaya.vercel.app">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg" />
